@@ -1,8 +1,9 @@
 {
-  "state": "ACTIVE",
-  "duration": 2716.074832677841,
+  "state": "IDLE",
+  "duration": 709.3193345069885,
   "pending_speech": 0,
   "status": "running",
-  "pid": 32160,
-  "timestamp": 1784456515.097489,
+  "pid": 13176,
+  "timestamp": 1784456580.6502364,
   "project": "C:\\Users\\辉呀1加1\\Desktop\\智能体语言对话功能"
+}
