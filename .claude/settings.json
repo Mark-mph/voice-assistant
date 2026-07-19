@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "start powershell -NoExit -Command \"cd 'C:\\Users\\辉呀1加1\\Desktop\\智能体语言对话功能'; python voice-skill\\src\\main.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

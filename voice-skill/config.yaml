@@ -1,0 +1,68 @@
+# 语音对话 Skill 配置
+
+audio:
+  sample_rate: 16000
+  block_size: 512          # 每帧采样数 (32ms)
+  mic_device: null          # null = 系统默认，或设备索引号
+  speaker_device: null
+
+wake_word:
+  model_name: "sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01"
+  keywords: "k l ou d @Claude"
+  threshold: 0.05
+  score: 1.0
+  provider: "cpu"
+
+vad:
+  speech_threshold: 0.05
+  min_speech_ms: 250
+  min_silence_ms: 500
+  speech_pad_ms: 400
+
+stt:
+  model: "medium"
+  device: "cpu"
+  compute_type: "int8"
+  language: "zh"
+  beam_size: 5
+  fallback_model: "small"
+
+tts:
+  voice: "zh-CN-YunxiNeural"
+  rate: "+0%"
+  volume: "+0%"
+
+effects:
+  enabled: true
+  compressor:
+    threshold_db: -24
+    ratio: 4
+    attack_ms: 1
+    release_ms: 100
+  reverb:
+    room_size: 0.3
+    damping: 0.5
+    wet_level: 0.15
+    dry_level: 0.85
+    width: 1.0
+
+conversation:
+  cooldown_seconds: 20
+  exit_phrases: ["bye", "拜拜", "再见", "退下", "先这样", "拜"]
+  max_active_duration: 600
+
+injection:
+  window_title_pattern: "Claude Code"
+  paste_delay_ms: 50
+  enter_delay_ms: 100
+
+memory:
+  enabled: true
+  auto_refine: true
+  max_context_facts: 5
+
+paths:
+  models_dir: "./voice-skill/models"
+  memory_dir: "./memory_store"
+  pid_file: ".voice/voice_assistant.pid"
+  log_file: ".voice/voice_assistant.log"

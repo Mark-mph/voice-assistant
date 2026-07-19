@@ -1,0 +1,27 @@
+2026-07-19 12:37:37,958 [INFO] voice_assistant: PID: 31852
+2026-07-19 12:37:37,958 [INFO] voice_assistant: 项目目录: C:\Users\辉呀1加1\Desktop\智能体语言对话功能\voice-skill
+2026-07-19 12:37:37,958 [INFO] voice_assistant: Python: 3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]
+2026-07-19 12:37:37,959 [INFO] voice_assistant: ============================================================
+2026-07-19 12:37:37,959 [INFO] voice_assistant: 语音助手启动中...
+2026-07-19 12:37:37,959 [INFO] voice_assistant: ============================================================
+2026-07-19 12:37:38,018 [INFO] voice_assistant: 所有组件初始化完成
+2026-07-19 12:37:38,019 [INFO] voice_assistant: 加载 ML 模型...
+2026-07-19 12:37:38,019 [INFO] src.vad: 正在加载 Silero VAD 模型...
+2026-07-19 12:37:40,873 [INFO] src.vad: Silero VAD 模型就绪
+2026-07-19 12:37:40,891 [ERROR] src.wake_word: KWS model files missing
+2026-07-19 12:37:40,891 [WARNING] voice_assistant: ⚠️ 唤醒词模型加载失败！将无法检测 'Hey Claude'
+2026-07-19 12:37:41,074 [INFO] src.stt: 加载 faster-whisper 模型: medium on cuda
+2026-07-19 12:37:46,781 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-medium/revision/main "HTTP/1.1 200 OK"
+2026-07-19 12:37:52,011 [INFO] src.stt: Whisper 模型在 GPU 上就绪
+2026-07-19 12:37:52,011 [INFO] voice_assistant: 所有模型加载完成
+2026-07-19 12:37:52,046 [INFO] src.audio_capture: 麦克风已启动: 16000Hz, block=512
+2026-07-19 12:37:52,048 [INFO] voice_assistant: ✅ 语音助手已启动！等待唤醒词 'Hey Claude'...
+2026-07-19 12:37:52,048 [INFO] voice_assistant: 主循环启动
+2026-07-19 12:40:01,963 [INFO] voice_assistant: 收到信号 2
+2026-07-19 12:40:01,963 [INFO] voice_assistant: 正在关闭语音助手...
+2026-07-19 12:40:01,987 [INFO] src.audio_capture: 麦克风已关闭
+2026-07-19 12:40:02,007 [INFO] src.stt: STT 模型已卸载
+2026-07-19 12:40:02,008 [INFO] voice_assistant: 👋 语音助手已关闭
+2026-07-19 12:40:02,009 [INFO] voice_assistant: 正在关闭语音助手...
+2026-07-19 12:40:02,009 [INFO] src.audio_capture: 麦克风已关闭
+2026-07-19 12:40:02,010 [INFO] voice_assistant: 👋 语音助手已关闭
